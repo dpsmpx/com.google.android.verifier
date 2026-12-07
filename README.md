@@ -33,6 +33,10 @@ This project is independent and is not affiliated with, endorsed by, or develope
 - [Releases](https://github.com/dpsmpx/com.google.android.verifier/releases)
 - [GitHub Actions](https://github.com/dpsmpx/com.google.android.verifier/actions)
 
+### Video Guide to uninstall Google com.google.android.verifier
+
+- [YouTube](https://youtube.com/shorts/grglCkoZbUM?is=f2m3KbGdfs50vSSC)
+
 ### License
 
 Licensed under [0BSD](LICENSE). Anyone may use, copy, modify, fork, redistribute or sell this software, including for commercial purposes, without an attribution requirement. The software is provided as is, without warranties.
