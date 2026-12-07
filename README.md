@@ -16,6 +16,12 @@ This is an experimental placeholder, not a verification service. Its effectivene
 
 The original Google package must be absent before attempting to install this placeholder. Merely disabling an existing package is not equivalent to uninstalling it. Shizuku and Canta are third-party Android package-management tools; removing system security components can affect device security and functionality. Removal for the current user does not necessarily remove the system package or resolve signing conflicts. Installation is not guaranteed.
 
+### Package compatibility
+
+Android may report `INSTALL_FAILED_UPDATE_INCOMPATIBLE` when an ordinary APK update has an incompatible signing certificate. This is a package-manager compatibility check, not proof that the original Google component cannot be restored or that developer verification is disabled. A higher versionCode does not grant additional privileges or guarantee protection against system-managed installation.
+
+For testing your own applications, Android's documented ADB installation workflow is an alternative to developer verification waiting periods.
+
 ### What the app does
 
 - Displays the message: "It's not verifier, it's just an empty app, not by Google".
@@ -58,6 +64,12 @@ Licensed under [0BSD](LICENSE). Anyone may use, copy, modify, fork, redistribute
 ### Предварительное условие установки
 
 Перед попыткой установки заглушки оригинальный пакет Google должен отсутствовать. Простое отключение пакета не равнозначно его удалению. Shizuku и Canta — сторонние инструменты управления пакетами Android. Удаление системных компонентов безопасности может повлиять на защищённость и работоспособность устройства. Удаление пакета для текущего пользователя не обязательно удаляет системный пакет или устраняет конфликт подписей. Установка не гарантируется.
+
+### Совместимость пакетов
+
+При обычном обновлении APK с несовместимым сертификатом подписи Android может вернуть ошибку `INSTALL_FAILED_UPDATE_INCOMPATIBLE`. Это проверка совместимости пакетов, а не доказательство невозможности восстановления оригинального компонента Google или отключения проверки разработчиков. Повышенный versionCode не предоставляет дополнительных полномочий и не гарантирует защиту от системной установки.
+
+Для тестирования собственных приложений можно использовать документированный механизм установки через ADB без ожидания проверки разработчика.
 
 ### Функциональность
 
