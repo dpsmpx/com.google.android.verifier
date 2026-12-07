@@ -1,0 +1,69 @@
+# com.google.android.verifier — unofficial empty app
+
+## English
+
+### Purpose
+
+This project is an unofficial, minimal Android placeholder with the application ID `com.google.android.verifier`.
+
+Its intended purpose is to occupy the package name after a user has removed Google's developer verification application, in an attempt to prevent Android or Google from automatically reinstalling it when installing apps from unknown sources.
+
+The project is primarily intended for developers who want to test their own fresh Android builds without unnecessary interruptions, including the reported 24-hour waiting period associated with developer verification.
+
+This is an experimental placeholder, not a verification service. Its effectiveness in preventing reinstallation or avoiding waiting periods has not been established.
+
+### What the app does
+
+- Displays the message: "It's not verifier, it's just an empty app, not by Google".
+- Requests no permissions and performs no network or background operations.
+- Uses no third-party runtime libraries.
+
+### Limitations and disclaimer
+
+There is no guarantee that Android or Google will not install, restore, replace or otherwise deploy the original verification application. Android may reject installation when an existing package has a different signing certificate. System behavior may change at any time.
+
+This project is independent and is not affiliated with, endorsed by, or developed by Google. It does not provide developer verification or any guarantee of security, compatibility or successful installation. Use at your own risk.
+
+### Downloads and source
+
+- [Releases](https://github.com/dpsmpx/com.google.android.verifier/releases)
+- [GitHub Actions](https://github.com/dpsmpx/com.google.android.verifier/actions)
+
+### License
+
+Licensed under [0BSD](LICENSE). Anyone may use, copy, modify, fork, redistribute or sell this software, including for commercial purposes, without an attribution requirement. The software is provided as is, without warranties.
+
+---
+
+## Русский
+
+### Назначение
+
+Это неофициальное минимальное приложение-заглушка для Android с идентификатором `com.google.android.verifier`.
+
+Цель проекта — занять имя пакета после удаления пользователем приложения Google для проверки разработчиков, в попытке предотвратить его автоматическую повторную установку Android или Google при установке приложений из неизвестных источников.
+
+Проект предназначен в первую очередь для удобства разработчиков, тестирующих свежие сборки собственных приложений, в том числе желающих избежать 24-часового ожидания, связанного с проверкой разработчика.
+
+Это экспериментальная заглушка, а не сервис проверки. Возможность предотвратить повторную установку оригинального приложения или исключить ожидание не подтверждена.
+
+### Функциональность
+
+- Выводит текст: "It's not verifier, it's just an empty app, not by Google".
+- Не запрашивает разрешений, не использует интернет и не выполняет фоновых операций.
+- Не содержит сторонних библиотек времени выполнения.
+
+### Ограничения и отказ от гарантий
+
+Нет никаких гарантий, что Android или Google не смогут установить, восстановить или заменить заглушку оригинальным приложением. Android может отказать в установке при несовпадении подписей пакетов. Поведение системы может измениться в любой момент.
+
+Проект не связан с Google, не разработан и не одобрен этой компанией. Приложение не выполняет проверку разработчиков и не гарантирует безопасность, совместимость или успешную установку. Используйте на свой страх и риск.
+
+### Скачать
+
+- [Релизы](https://github.com/dpsmpx/com.google.android.verifier/releases)
+- [Сборки GitHub Actions](https://github.com/dpsmpx/com.google.android.verifier/actions)
+
+### Лицензия
+
+Проект распространяется под лицензией [0BSD](LICENSE). Любой желающий может свободно использовать, копировать, изменять, форкать, распространять и продавать приложение, в том числе в коммерческих целях, без обязательного указания авторства. Программное обеспечение предоставляется «как есть», без каких-либо гарантий.
