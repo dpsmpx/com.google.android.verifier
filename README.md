@@ -88,6 +88,9 @@ Licensed under [0BSD](LICENSE). Anyone may use, copy, modify, fork, redistribute
 - [Релизы](https://github.com/dpsmpx/com.google.android.verifier/releases)
 - [Сборки GitHub Actions](https://github.com/dpsmpx/com.google.android.verifier/actions)
 
+### Видео инструкция как удалить стандартное приложение от Google
+- [YouTube](https://youtube.com/shorts/grglCkoZbUM?is=f2m3KbGdfs50vSSC)
+
 ### Лицензия
 
 Проект распространяется под лицензией [0BSD](LICENSE). Любой желающий может свободно использовать, копировать, изменять, форкать, распространять и продавать приложение, в том числе в коммерческих целях, без обязательного указания авторства. Программное обеспечение предоставляется «как есть», без каких-либо гарантий.
