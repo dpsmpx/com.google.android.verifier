@@ -12,6 +12,10 @@ The project is primarily intended for developers who want to test their own fres
 
 This is an experimental placeholder, not a verification service. Its effectiveness in preventing reinstallation or avoiding waiting periods has not been established.
 
+### Installation prerequisite
+
+The original Google package must be absent before attempting to install this placeholder. Merely disabling an existing package is not equivalent to uninstalling it. Shizuku and Canta are third-party Android package-management tools; removing system security components can affect device security and functionality. Removal for the current user does not necessarily remove the system package or resolve signing conflicts. Installation is not guaranteed.
+
 ### What the app does
 
 - Displays the message: "It's not verifier, it's just an empty app, not by Google".
@@ -46,6 +50,10 @@ Licensed under [0BSD](LICENSE). Anyone may use, copy, modify, fork, redistribute
 Проект предназначен в первую очередь для удобства разработчиков, тестирующих свежие сборки собственных приложений, в том числе желающих избежать 24-часового ожидания, связанного с проверкой разработчика.
 
 Это экспериментальная заглушка, а не сервис проверки. Возможность предотвратить повторную установку оригинального приложения или исключить ожидание не подтверждена.
+
+### Предварительное условие установки
+
+Перед попыткой установки заглушки оригинальный пакет Google должен отсутствовать. Простое отключение пакета не равнозначно его удалению. Shizuku и Canta — сторонние инструменты управления пакетами Android. Удаление системных компонентов безопасности может повлиять на защищённость и работоспособность устройства. Удаление пакета для текущего пользователя не обязательно удаляет системный пакет или устраняет конфликт подписей. Установка не гарантируется.
 
 ### Функциональность
 
